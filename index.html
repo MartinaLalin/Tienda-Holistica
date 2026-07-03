@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Holística</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="inicio" class="encabezado">
+    <nav class="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="presentacion">
+      <h1>Tienda Holística</h1>
+      <p>Productos para armonizar tu energía y tu espacio</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="nosotros" class="nosotros">
+      <h2>Nosotros</h2>
+      <p>
+        Somos una tienda holística dedicada a acompañar momentos de bienestar,
+        calma y conexión personal. Elegimos cada producto con amor, buscando
+        ofrecer herramientas que ayuden a armonizar los espacios y la energía.
+      </p>
+      <p>
+        Nuestra trayectoria nace del deseo de compartir productos naturales,
+        artesanales y energéticos para quienes buscan crear ambientes más cálidos,
+        conscientes y equilibrados.
+      </p>
+    </section>
+
+    <section id="productos" class="contenedor">
+      <div class="seccion-productos">
+        <h2>Productos</h2>
+        <div id="lista-productos" class="productos"></div>
+      </div>
+
+      <aside class="carrito">
+        <h2>Carrito</h2>
+
+        <div id="lista-carrito" class="lista-carrito">
+          <p class="carrito-vacio">El carrito está vacío.</p>
+        </div>
+
+        <div class="total">
+          <span>Total:</span>
+          <strong id="total">$0</strong>
+        </div>
+
+        <button id="confirmar-compra" class="btn-confirmar">
+          Confirmar compra por WhatsApp
+        </button>
+
+        <button id="vaciar-carrito" class="btn-vaciar">
+          Vaciar carrito
+        </button>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="contacto" class="pie">
+    <h2>Contacto</h2>
+    <p>Instagram: <a href="https://www.instagram.com/espaciodharma.sv" target="_blank">@espaciodharma.sv</a></p>
+    <p>Email: <a href="mailto:martina.zlalin@gmail.com">martina.zlalin@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/5491128475369" target="_blank">+54 9 11 2847-5369</a></p>
+    <p>Horario de atención: Lunes a sábado de 10 a 19 hs</p>
+
+    <a href="#inicio" class="volver">Volver al inicio</a>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
